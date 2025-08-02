@@ -1,0 +1,882 @@
+[
+  {
+    "stock_code": "F",
+    "action": "Short put",
+    "buy_in_date": "28 Jan",
+    "expiry": "21 Feb",
+    "strike": 9.35,
+    "contract_size": 5,
+    "option_price": 0.27,
+    "cash": 135
+  },
+  {
+    "stock_code": "F",
+    "action": "Buy",
+    "buy_in_date": "23 Feb",
+    "expiry": "23 Feb",
+    "strike": 9.35,
+    "contract_size": 5,
+    "option_price": null,
+    "cash": -4675
+  },
+  {
+    "stock_code": "F",
+    "action": "Short call",
+    "buy_in_date": "2025-02-24",
+    "expiry": "2025-03-07",
+    "strike": 9.35,
+    "contract_size": 5,
+    "option_price": 0.19,
+    "cash": 95
+  },
+  {
+    "stock_code": "F",
+    "action": "Short put",
+    "buy_in_date": "2025-02-24",
+    "expiry": "2025-03-07",
+    "strike": 9.35,
+    "contract_size": 4,
+    "option_price": 0.09,
+    "cash": 36
+  },
+  {
+    "stock_code": "F",
+    "action": "Sell",
+    "buy_in_date": "2025-03-09",
+    "expiry": "2025-03-09",
+    "strike": 9.35,
+    "contract_size": 5,
+    "option_price": null,
+    "cash": 4675
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short put",
+    "buy_in_date": "2025-01-13",
+    "expiry": "2025-02-21",
+    "strike": 16.5,
+    "contract_size": 4,
+    "option_price": 0.37,
+    "cash": 148
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Buy in",
+    "buy_in_date": "2025-02-23",
+    "expiry": "2025-02-21",
+    "strike": 16.5,
+    "contract_size": 4,
+    "option_price": null,
+    "cash": -6600
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short call",
+    "buy_in_date": "2025-02-24",
+    "expiry": "2025-03-07",
+    "strike": 15.5,
+    "contract_size": 2,
+    "option_price": 0.44,
+    "cash": 88
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short put",
+    "buy_in_date": "2025-02-26",
+    "expiry": "2025-03-07",
+    "strike": 15.5,
+    "contract_size": 2,
+    "option_price": 0.38,
+    "cash": 76
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short put",
+    "buy_in_date": "2025-03-03",
+    "expiry": "2025-03-14",
+    "strike": 14,
+    "contract_size": 2,
+    "option_price": 0.47,
+    "cash": 96
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Buy in ",
+    "buy_in_date": "2025-03-05",
+    "expiry": "2025-03-05",
+    "strike": 15.5,
+    "contract_size": 2,
+    "option_price": null,
+    "cash": -3100
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Buy in",
+    "buy_in_date": "2025-03-12",
+    "expiry": "2025-03-12",
+    "strike": 14,
+    "contract_size": 2,
+    "option_price": null,
+    "cash": -2800
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short call",
+    "buy_in_date": "2025-03-12",
+    "expiry": "2025-03-21",
+    "strike": 11.5,
+    "contract_size": 2,
+    "option_price": 0.22,
+    "cash": 44
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short call",
+    "buy_in_date": "2025-03-24",
+    "expiry": "2025-03-28",
+    "strike": 12.5,
+    "contract_size": 2,
+    "option_price": 0.04,
+    "cash": 8
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short put",
+    "buy_in_date": "2025-03-24",
+    "expiry": "2025-03-28",
+    "strike": 11.5,
+    "contract_size": 1,
+    "option_price": 0.13,
+    "cash": 13
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Buy in ",
+    "buy_in_date": "2025-03-30",
+    "expiry": "",
+    "strike": 11.5,
+    "contract_size": 1,
+    "option_price": null,
+    "cash": -1150
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short call",
+    "buy_in_date": "2025-04-07",
+    "expiry": "2025-04-11",
+    "strike": 10,
+    "contract_size": 3,
+    "option_price": null,
+    "cash": 75
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short put",
+    "buy_in_date": "2025-04-07",
+    "expiry": "2025-04-11",
+    "strike": 9,
+    "contract_size": 1,
+    "option_price": null,
+    "cash": 33
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short call",
+    "buy_in_date": "2025-05-06",
+    "expiry": "2025-05-09",
+    "strike": 11.5,
+    "contract_size": 3,
+    "option_price": 0.3,
+    "cash": 9
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short call",
+    "buy_in_date": "2025-05-13",
+    "expiry": "2025-05-15",
+    "strike": 12,
+    "contract_size": 1,
+    "option_price": 0.25,
+    "cash": 25
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short call",
+    "buy_in_date": "2025-05-16",
+    "expiry": "2025-05-23",
+    "strike": 12.5,
+    "contract_size": 1,
+    "option_price": 0.15,
+    "cash": 15
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short put",
+    "buy_in_date": "2025-05-28",
+    "expiry": "2025-06-06",
+    "strike": 11,
+    "contract_size": 1,
+    "option_price": 0.15,
+    "cash": 15
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short call",
+    "buy_in_date": "2025-06-23",
+    "expiry": "2025-06-25",
+    "strike": 11,
+    "contract_size": 9,
+    "option_price": 0.07,
+    "cash": 63
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short call",
+    "buy_in_date": "2025-07-01",
+    "expiry": "2025-07-11",
+    "strike": 12.5,
+    "contract_size": 9,
+    "option_price": 0.1,
+    "cash": 90
+  },
+  {
+    "stock_code": "AAL",
+    "action": "Short call",
+    "buy_in_date": "2025-07-22",
+    "expiry": "2025-07-25",
+    "strike": 13.5,
+    "contract_size": 9,
+    "option_price": 0.08,
+    "cash": 72
+  },
+  {
+    "stock_code": "T",
+    "action": "Short put",
+    "buy_in_date": "",
+    "expiry": "2025-03-21",
+    "strike": 26,
+    "contract_size": 3,
+    "option_price": 0.38,
+    "cash": 114
+  },
+  {
+    "stock_code": "",
+    "action": "",
+    "buy_in_date": "",
+    "expiry": "",
+    "strike": null,
+    "contract_size": null,
+    "option_price": null,
+    "cash": null
+  },
+  {
+    "stock_code": "",
+    "action": "",
+    "buy_in_date": "",
+    "expiry": "",
+    "strike": null,
+    "contract_size": null,
+    "option_price": null,
+    "cash": null
+  },
+  {
+    "stock_code": "JD",
+    "action": "Short put",
+    "buy_in_date": "2025-03-18",
+    "expiry": "2025-03-21",
+    "strike": 45,
+    "contract_size": 1,
+    "option_price": 0.98,
+    "cash": 98
+  },
+  {
+    "stock_code": "JD",
+    "action": "Long put",
+    "buy_in_date": "2025-03-20",
+    "expiry": "2025-03-21",
+    "strike": 45,
+    "contract_size": 1,
+    "option_price": 2.2,
+    "cash": -220
+  },
+  {
+    "stock_code": "JD",
+    "action": "Short put",
+    "buy_in_date": "2025-03-21",
+    "expiry": "2025-03-28",
+    "strike": 41.5,
+    "contract_size": 2,
+    "option_price": 0.76,
+    "cash": 152
+  },
+  {
+    "stock_code": "JD",
+    "action": "Buy in",
+    "buy_in_date": "2025-03-30",
+    "expiry": "",
+    "strike": 41.5,
+    "contract_size": 2,
+    "option_price": null,
+    "cash": -8300
+  },
+  {
+    "stock_code": "JD",
+    "action": "Short call",
+    "buy_in_date": "2025-03-31",
+    "expiry": "2025-04-04",
+    "strike": 41.5,
+    "contract_size": 2,
+    "option_price": 0.81,
+    "cash": 162
+  },
+  {
+    "stock_code": "JD",
+    "action": "Short call",
+    "buy_in_date": "2025-04-07",
+    "expiry": "2025-04-11",
+    "strike": 36.5,
+    "contract_size": 2,
+    "option_price": 0.7,
+    "cash": 140
+  },
+  {
+    "stock_code": "JD",
+    "action": "Short call",
+    "buy_in_date": "2025-04-14",
+    "expiry": "2025-04-17",
+    "strike": 42,
+    "contract_size": 2,
+    "option_price": 0.34,
+    "cash": 68
+  },
+  {
+    "stock_code": "JD",
+    "action": "Short call",
+    "buy_in_date": "2025-04-21",
+    "expiry": "2025-04-25",
+    "strike": 36.5,
+    "contract_size": 2,
+    "option_price": 0.16,
+    "cash": 32
+  },
+  {
+    "stock_code": "JD",
+    "action": "Short call",
+    "buy_in_date": "2025-04-28",
+    "expiry": "2025-03-02",
+    "strike": 35,
+    "contract_size": 2,
+    "option_price": 0.14,
+    "cash": 28
+  },
+  {
+    "stock_code": "JD",
+    "action": "Dividend",
+    "buy_in_date": "2025-04-30",
+    "expiry": "",
+    "strike": null,
+    "contract_size": null,
+    "option_price": null,
+    "cash": 200
+  },
+  {
+    "stock_code": "JD",
+    "action": "Short call",
+    "buy_in_date": "2025-05-05",
+    "expiry": "2025-05-09",
+    "strike": 36.5,
+    "contract_size": 2,
+    "option_price": 0.19,
+    "cash": 38
+  },
+  {
+    "stock_code": "JD",
+    "action": "Short call",
+    "buy_in_date": "2025-05-12",
+    "expiry": "2025-05-16",
+    "strike": 42,
+    "contract_size": 2,
+    "option_price": 0.21,
+    "cash": 42
+  },
+  {
+    "stock_code": "JD",
+    "action": "Short put",
+    "buy_in_date": "2025-05-15",
+    "expiry": "2025-05-23",
+    "strike": 33.5,
+    "contract_size": 1,
+    "option_price": 0.63,
+    "cash": 63
+  },
+  {
+    "stock_code": "JD",
+    "action": "Long put",
+    "buy_in_date": "2025-05-22",
+    "expiry": "2025-05-23",
+    "strike": 33.5,
+    "contract_size": 1,
+    "option_price": 0.42,
+    "cash": -42
+  },
+  {
+    "stock_code": "TSLA",
+    "action": "Long call",
+    "buy_in_date": "2025-03-21",
+    "expiry": "2025-03-21",
+    "strike": 245,
+    "contract_size": 1,
+    "option_price": 2.2,
+    "cash": -220
+  },
+  {
+    "stock_code": "TSLA",
+    "action": "Short call",
+    "buy_in_date": "2025-03-21",
+    "expiry": "2025-03-21",
+    "strike": 245,
+    "contract_size": 1,
+    "option_price": 1,
+    "cash": 100
+  },
+  {
+    "stock_code": "TSLA",
+    "action": "Short put",
+    "buy_in_date": "2025-06-10",
+    "expiry": "2025-06-13",
+    "strike": 310,
+    "contract_size": 1,
+    "option_price": 7.5,
+    "cash": 750
+  },
+  {
+    "stock_code": "TSLA",
+    "action": "Short put",
+    "buy_in_date": "2025-06-12",
+    "expiry": "2025-06-20",
+    "strike": 330,
+    "contract_size": 1,
+    "option_price": 11.2,
+    "cash": 1120
+  },
+  {
+    "stock_code": "TSLA",
+    "action": "Long put",
+    "buy_in_date": "2025-06-17",
+    "expiry": "2025-06-20",
+    "strike": 330,
+    "contract_size": 1,
+    "option_price": 11.56,
+    "cash": -1156
+  },
+  {
+    "stock_code": "TSLA",
+    "action": "Short put",
+    "buy_in_date": "2025-06-17",
+    "expiry": "2025-06-27",
+    "strike": 322.5,
+    "contract_size": 1,
+    "option_price": 14,
+    "cash": 1400
+  },
+  {
+    "stock_code": "TSLA",
+    "action": "Short put",
+    "buy_in_date": "2025-06-27",
+    "expiry": "2025-07-25",
+    "strike": 290,
+    "contract_size": 1,
+    "option_price": 7.5,
+    "cash": 750
+  },
+  {
+    "stock_code": "TSLA",
+    "action": "Short put",
+    "buy_in_date": "2025-06-30",
+    "expiry": "2025-07-03",
+    "strike": 312.5,
+    "contract_size": 1,
+    "option_price": 5.3,
+    "cash": 530
+  },
+  {
+    "stock_code": "TSLA",
+    "action": "Short put",
+    "buy_in_date": "2025-07-03",
+    "expiry": "2025-07-11",
+    "strike": 310,
+    "contract_size": 1,
+    "option_price": 6.3,
+    "cash": 630
+  },
+  {
+    "stock_code": "TSLA",
+    "action": "Long put",
+    "buy_in_date": "2025-07-03",
+    "expiry": "2025-07-11",
+    "strike": 310,
+    "contract_size": 1,
+    "option_price": 6.15,
+    "cash": -615
+  },
+  {
+    "stock_code": "TSLA",
+    "action": "Short put",
+    "buy_in_date": "2025-07-03",
+    "expiry": "2025-07-11",
+    "strike": 310,
+    "contract_size": 1,
+    "option_price": 5.3,
+    "cash": 530
+  },
+  {
+    "stock_code": "TSLA",
+    "action": "Long put",
+    "buy_in_date": "2025-07-11",
+    "expiry": "2025-07-11",
+    "strike": 310,
+    "contract_size": 1,
+    "option_price": 3.9,
+    "cash": -390
+  },
+  {
+    "stock_code": "TSLA",
+    "action": "Short put",
+    "buy_in_date": "2025-07-11",
+    "expiry": "2025-07-18",
+    "strike": 297.5,
+    "contract_size": 1,
+    "option_price": 4.5,
+    "cash": 450
+  },
+  {
+    "stock_code": "TSLA",
+    "action": "Short put",
+    "buy_in_date": "2025-07-22",
+    "expiry": "2025-07-25",
+    "strike": 307.5,
+    "contract_size": 1,
+    "option_price": 3.25,
+    "cash": 325
+  },
+  {
+    "stock_code": "KO",
+    "action": "Short put",
+    "buy_in_date": "2025-03-24",
+    "expiry": "2025-03-28",
+    "strike": 68,
+    "contract_size": 1,
+    "option_price": 0.22,
+    "cash": 22
+  },
+  {
+    "stock_code": "KO",
+    "action": "Short put",
+    "buy_in_date": "2025-07-16",
+    "expiry": "2025-07-25",
+    "strike": 67,
+    "contract_size": 3,
+    "option_price": 0.49,
+    "cash": 147
+  },
+  {
+    "stock_code": "UNH",
+    "action": "Short put",
+    "buy_in_date": "2025-05-16",
+    "expiry": "2025-05-23",
+    "strike": 270,
+    "contract_size": 1,
+    "option_price": 10.25,
+    "cash": 1025
+  },
+  {
+    "stock_code": "UNH",
+    "action": "Short put",
+    "buy_in_date": "2025-05-22",
+    "expiry": "2025-05-30",
+    "strike": 285,
+    "contract_size": 1,
+    "option_price": 4.7,
+    "cash": 470
+  },
+  {
+    "stock_code": "UNH",
+    "action": "Short put",
+    "buy_in_date": "2025-05-28",
+    "expiry": "2025-06-06",
+    "strike": 285,
+    "contract_size": 1,
+    "option_price": 4.1,
+    "cash": 410
+  },
+  {
+    "stock_code": "UNH",
+    "action": "Short put",
+    "buy_in_date": "2025-06-04",
+    "expiry": "2025-06-13",
+    "strike": 300,
+    "contract_size": 1,
+    "option_price": 5,
+    "cash": 500
+  },
+  {
+    "stock_code": "UNH",
+    "action": "Short put",
+    "buy_in_date": "2025-06-16",
+    "expiry": "2025-06-25",
+    "strike": 305,
+    "contract_size": 1,
+    "option_price": 3.2,
+    "cash": 320
+  },
+  {
+    "stock_code": "UNH",
+    "action": "Long put",
+    "buy_in_date": "2025-06-20",
+    "expiry": "2025-06-25",
+    "strike": 305,
+    "contract_size": 1,
+    "option_price": 1.8,
+    "cash": -180
+  },
+  {
+    "stock_code": "UNH",
+    "action": "Short put",
+    "buy_in_date": "2025-06-20",
+    "expiry": "2025-06-25",
+    "strike": 302.5,
+    "contract_size": 1,
+    "option_price": 4.6,
+    "cash": 460
+  },
+  {
+    "stock_code": "UNH",
+    "action": "Short put",
+    "buy_in_date": "2025-06-30",
+    "expiry": "2025-07-03",
+    "strike": 302.5,
+    "contract_size": 1,
+    "option_price": 1.4,
+    "cash": 140
+  },
+  {
+    "stock_code": "UNH",
+    "action": "Short put",
+    "buy_in_date": "2025-07-03",
+    "expiry": "2025-07-11",
+    "strike": 300,
+    "contract_size": 1,
+    "option_price": 1.66,
+    "cash": 166
+  },
+  {
+    "stock_code": "UNH",
+    "action": "Short put",
+    "buy_in_date": "2025-07-08",
+    "expiry": "2025-07-18",
+    "strike": 295,
+    "contract_size": 1,
+    "option_price": 2.1,
+    "cash": 210
+  },
+  {
+    "stock_code": "UNH",
+    "action": "Buy in",
+    "buy_in_date": "2025-07-20",
+    "expiry": "",
+    "strike": 295,
+    "contract_size": 1,
+    "option_price": null,
+    "cash": -29500
+  },
+  {
+    "stock_code": "UNH",
+    "action": "Short call",
+    "buy_in_date": "2025-07-23",
+    "expiry": "2025-07-25",
+    "strike": 297.5,
+    "contract_size": 1,
+    "option_price": 0.83,
+    "cash": 83
+  },
+  {
+    "stock_code": "UNH",
+    "action": "Short call",
+    "buy_in_date": "2025-07-24",
+    "expiry": "2025-08-01",
+    "strike": 305,
+    "contract_size": 1,
+    "option_price": 5.9,
+    "cash": 590
+  },
+  {
+    "stock_code": "UNH",
+    "action": "Short put",
+    "buy_in_date": "2025-07-24",
+    "expiry": "2025-08-01",
+    "strike": 275,
+    "contract_size": 1,
+    "option_price": 6.8,
+    "cash": 680
+  },
+  {
+    "stock_code": "NVDA",
+    "action": "Short put",
+    "buy_in_date": "2025-05-20",
+    "expiry": "2025-05-23",
+    "strike": 131,
+    "contract_size": 1,
+    "option_price": 1.3,
+    "cash": 130
+  },
+  {
+    "stock_code": "NVDA",
+    "action": "Short put",
+    "buy_in_date": "2025-05-23",
+    "expiry": "2025-05-30",
+    "strike": 130,
+    "contract_size": 1,
+    "option_price": 4.35,
+    "cash": 435
+  },
+  {
+    "stock_code": "NVDA",
+    "action": "Long put",
+    "buy_in_date": "2025-05-23",
+    "expiry": "2025-05-23",
+    "strike": 131,
+    "contract_size": 1,
+    "option_price": 0.23,
+    "cash": -23
+  },
+  {
+    "stock_code": "NVDA",
+    "action": "Short put",
+    "buy_in_date": "2025-05-30",
+    "expiry": "2025-06-06",
+    "strike": 131,
+    "contract_size": 1,
+    "option_price": 1.83,
+    "cash": 183
+  },
+  {
+    "stock_code": "NVDA",
+    "action": "Short put",
+    "buy_in_date": "2025-05-30",
+    "expiry": "2025-06-06",
+    "strike": 132,
+    "contract_size": 1,
+    "option_price": 1.92,
+    "cash": 192
+  },
+  {
+    "stock_code": "NVDA",
+    "action": "Short put",
+    "buy_in_date": "2025-06-09",
+    "expiry": "2025-06-13",
+    "strike": 140,
+    "contract_size": 1,
+    "option_price": 1.19,
+    "cash": 119
+  },
+  {
+    "stock_code": "NVDA",
+    "action": "Short put",
+    "buy_in_date": "2025-06-20",
+    "expiry": "2025-06-27",
+    "strike": 140,
+    "contract_size": 1,
+    "option_price": 1.1,
+    "cash": 110
+  },
+  {
+    "stock_code": "NVDA",
+    "action": "Long put",
+    "buy_in_date": "2025-06-20",
+    "expiry": "2025-06-27",
+    "strike": 140,
+    "contract_size": 1,
+    "option_price": 1.06,
+    "cash": -106
+  },
+  {
+    "stock_code": "NVDA",
+    "action": "Short put",
+    "buy_in_date": "2025-06-23",
+    "expiry": "2025-06-25",
+    "strike": 140,
+    "contract_size": 1,
+    "option_price": 0.65,
+    "cash": 65
+  },
+  {
+    "stock_code": "NVDA",
+    "action": "Short put",
+    "buy_in_date": "2025-07-08",
+    "expiry": "2025-07-18",
+    "strike": 152.5,
+    "contract_size": 1,
+    "option_price": 1.25,
+    "cash": 125
+  },
+  {
+    "stock_code": "Hims",
+    "action": "Short put",
+    "buy_in_date": "2025-06-27",
+    "expiry": "2025-07-03",
+    "strike": 48,
+    "contract_size": 2,
+    "option_price": 1.6,
+    "cash": 160
+  },
+  {
+    "stock_code": "Hims",
+    "action": "Long put",
+    "buy_in_date": "2025-06-27",
+    "expiry": "2025-07-03",
+    "strike": 48,
+    "contract_size": 2,
+    "option_price": 1.45,
+    "cash": -145
+  },
+  {
+    "stock_code": "Hims",
+    "action": "Short put",
+    "buy_in_date": "2025-06-30",
+    "expiry": "2025-07-03",
+    "strike": 46,
+    "contract_size": 3,
+    "option_price": 0.7,
+    "cash": 210
+  },
+  {
+    "stock_code": "Hims",
+    "action": "Short put",
+    "buy_in_date": "2025-07-14",
+    "expiry": "2025-07-18",
+    "strike": 46,
+    "contract_size": 3,
+    "option_price": 0.65,
+    "cash": 195
+  },
+  {
+    "stock_code": "AMD",
+    "action": "Short put",
+    "buy_in_date": "2025-06-27",
+    "expiry": "2025-07-03",
+    "strike": 141,
+    "contract_size": 1,
+    "option_price": 1.5,
+    "cash": 150
+  },
+  {
+    "stock_code": "AMD",
+    "action": "Long put",
+    "buy_in_date": "2025-06-27",
+    "expiry": "2025-07-03",
+    "strike": 141,
+    "contract_size": 1,
+    "option_price": 5.05,
+    "cash": -505
+  }
+]
